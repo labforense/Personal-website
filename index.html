@@ -4,109 +4,141 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Marius Caff | Cybersecurity & Computer Science</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
     <style>
         :root {
-            --bg-color: #0d1117;
-            --text-color: #c9d1d9;
-            --accent-color: #238636; /* Verde Terminal */
-            --link-color: #58a6ff;
-            --border-color: #30363d;
+            --bg: #0a0c10;
+            --card-bg: #161b22;
+            --primary: #238636; /* Verde Hacker */
+            --secondary: #58a6ff;
+            --text: #c9d1d9;
         }
 
         body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Poppins', sans-serif;
             margin: 0;
             padding: 0;
+            line-height: 1.6;
         }
 
-        header {
-            border-bottom: 1px solid var(--border-color);
-            padding: 3rem 1rem;
+        .header {
+            height: 60vh;
+            background: linear-gradient(rgba(10,12,16,0.8), rgba(10,12,16,0.8)), 
+                        url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1000'); /* Imagem de fundo sobre Cyber */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
             text-align: center;
+            border-bottom: 3px solid var(--primary);
         }
 
-        h1 { color: var(--accent-color); font-family: 'Courier New', monospace; margin: 0; }
+        h1 { font-family: 'Fira Code', monospace; font-size: 3rem; color: var(--primary); margin: 0; }
         
-        .container { max-width: 800px; margin: 2rem auto; padding: 0 1.5rem; }
+        .social-links { margin-top: 20px; }
+        .social-links a {
+            color: var(--text);
+            font-size: 1.5rem;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+        .social-links a:hover { color: var(--primary); transform: scale(1.2); }
 
-        .section { margin-bottom: 3.5rem; }
+        .container { max-width: 900px; margin: -50px auto 50px; padding: 20px; }
+
+        .section {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #30363d;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h2 { color: var(--secondary); border-bottom: 1px solid #30363d; padding-bottom: 10px; }
+
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
         
-        .card {
-            background: #161b22;
-            border: 1px solid var(--border-color);
-            padding: 1.5rem;
+        .project-card {
+            background: #0d1117;
+            padding: 20px;
             border-radius: 8px;
-            margin-top: 1rem;
-            transition: transform 0.2s;
+            border-left: 4px solid var(--primary);
         }
 
-        .card:hover { transform: translateY(-5px); border-color: var(--accent-color); }
+        .btn-dio {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+        }
 
-        .terminal-text { font-family: 'Courier New', monospace; color: var(--accent-color); font-weight: bold; }
+        footer { text-align: center; padding: 40px; color: #8b949e; font-size: 0.9rem; }
 
-        a { color: var(--link-color); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-
-        ul { list-style: none; padding: 0; }
-        li { margin-bottom: 0.5rem; }
-        li::before { content: "> "; color: var(--accent-color); font-weight: bold; }
-
-        footer { text-align: center; padding: 3rem; font-size: 0.9rem; border-top: 1px solid var(--border-color); color: #8b949e; }
+        @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } h1 { font-size: 2rem; } }
     </style>
 </head>
 <body>
 
-<header>
-    <h1>MARIUS CAFF</h1>
-    <p class="terminal-text">Estudante de Ciência da Computação | Enthusiast em Cibersegurança</p>
-</header>
-
-<div class="container">
-    <section class="section">
-        <h2>Sobre Mim</h2>
-        <p>
-            Em transição de carreira após 17 anos no varejo. Atualmente no primeiro ano de 
-            Ciência da Computação, unindo a maturidade de mercado com a sede por tecnologia. 
-            Minha jornada é marcada pela resiliência e pelo resgate de um sonho que nasceu na adolescência.
-        </p>
-    </section>
-
-    <section class="section">
-        <h2>Áreas de Estudo</h2>
-        <ul>
-            <li>Linguagem C e Algoritmos</li>
-            <li>Cibersegurança (Kali Linux, Nmap, Metasploit)</li>
-            <li>Desenvolvimento em Python e Chatbots de IA</li>
-            <li>Gestão Estratégica e Marketing</li>
-        </ul>
-    </section>
-
-    <section class="section">
-        <h2>Projetos em Destaque</h2>
-        <div class="card">
-            <h3>Marius AI</h3>
-            <p>Aplicação de chat baseada em inteligência artificial desenvolvida com Python e Streamlit.</p>
-            <a href="https://github.com/labforense" target="_blank">Ver Repositório no GitHub →</a>
+    <div class="header">
+        <h1>MARIUS CAFF</h1>
+        <p style="font-family: 'Fira Code';">Estudante de Ciência da Computação & Cibersegurança</p>
+        <div class="social-links">
+            <a href="https://github.com/labforense" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/learning/me/my-library/in-progress" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://web.dio.me/users/thiagowine?tab=achievements" target="_blank"><i class="fas fa-graduation-cap"></i></a>
         </div>
-        <div class="card">
-            <h3>Lab Forense</h3>
-            <p>Ambiente de estudos dedicado a pentesting, ferramentas de rede e segurança defensiva.</p>
-        </div>
-    </section>
+    </div>
 
-    <section class="section">
-        <h2>Trajetória</h2>
-        <p>Acompanhe meu relato detalhado sobre a mudança de carreira e a importância da educação na minha vida.</p>
-        <a href="LINK_DO_SEU_ARTIGO_NA_DIO" style="font-weight: bold; color: var(--accent-color);">[Artigo] Do Varejo à Computação: 20 anos de espera</a>
-    </section>
-</div>
+    <div class="container">
+        <section class="section">
+            <h2><i class="fas fa-user-shield"></i> Sobre a Jornada</h2>
+            <p>
+                Aos 35 anos, estou realizando o resgate de um sonho de infância. Após 17 anos de experiência no varejo, 
+                decidi que era hora de decodificar o futuro através da Ciência da Computação. 
+                Minha base é construída com resiliência, maturidade e uma curiosidade técnica que não para de crescer.
+            </p>
+            <a href="https://dio.me/articles/o-reencontro-com-o-futuro-por-que-levei-20-anos-para-entrar-na-computacao-66acba8a688e?utm_source=link&utm_campaign=mgm-o-reencontro-com-o-futuro-por-que-levei-20-anos-para-entrar-na-computacao-66acba8a688e&utm_medium=article" class="btn-dio">Ler minha história completa na DIO</a>
+        </section>
 
-<footer>
-    <p>&copy; 2026 Marius Caff - Cabo Frio, RJ</p>
-</footer>
+        <section class="section">
+            <h2><i class="fas fa-laptop-code"></i> Portfólio & Laboratório</h2>
+            <div class="grid">
+                <div class="project-card">
+                    <h3>Marius AI</h3>
+                    <p>Chatbot inteligente desenvolvido em Python para explorar os limites da IA.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Lab Forense</h3>
+                    <p>Meu repositório de estudos em Pentesting, Kali Linux e Segurança Ofensiva.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2><i class="fas fa-code-branch"></i> Habilidades Atuais</h2>
+            <p>
+                <i class="fas fa-check-circle" style="color: var(--primary);"></i> Lógica de Programação e Linguagem C<br>
+                <i class="fas fa-check-circle" style="color: var(--primary);"></i> Análise de Vulnerabilidades (Nmap, Metasploit)<br>
+                <i class="fas fa-check-circle" style="color: var(--primary);"></i> Administração de Sistemas Linux<br>
+                <i class="fas fa-check-circle" style="color: var(--primary);"></i> Estratégia de Negócios & Marketing
+            </p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Thiago Pereira (Marius Caff) - Cabo Frio, RJ</p>
+    </footer>
 
 </body>
 </html>
