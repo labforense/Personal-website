@@ -1,1 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
 
+// Gera os caminhos para cada post baseado no nome do arquivo (slug)
+export async function getStaticPaths() {
+  const regionalEntries = await getCollection('regional');
+  return regionalEntries.map(entry => ({
+    params: { slug: entry.slug }, props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await entry.render();
+---
+
+<BaseLayout title={entry.data.title}>
+  <article class="py-16 container mx-auto px-4 max-w-3xl">
+    <header class="mb-8">
+      <span class="text-primary font-bold uppercase tracking-wider text-sm">
+        {entry.data.category}
+      </span>
+      <h1 class="text-4xl md:text-5xl font-bold mt-2 mb-4">{entry.data.title}</h1>
+      <time class="text-gray-500 italic">
+        {entry.data.date.toLocaleDateString('pt-BR')}
+      </time>
+    </header>
+    
+    <div class="prose prose-lg dark:prose-invert max-w-none">
+      <Content />
+    </div>
+    
+    <div class="mt-12 pt-8 border-t">
+      <a href="/regional" class="text-primary hover:underline font-medium">
+        ← Voltar para explorações
+      </a>
+    </div>
+  </article>
+</BaseLayout>
