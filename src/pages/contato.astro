@@ -12,7 +12,13 @@ import { SITE } from '../config';
       </p>
 
       <div class="card mb-8">
-        <form id="contact-form" class="space-y-6">
+       <form name="contato" method="POST" data-netlify="true" class="space-y-6">
+
+  <input type="hidden" name="form-name" value="contato" />
+  
+  <div class="hidden">
+    <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+  </div>
           <div>
             <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
               Nome *
