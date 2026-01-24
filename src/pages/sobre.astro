@@ -5,27 +5,27 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout title="Sobre">
   <section class="py-16">
     <div class="container mx-auto px-4 max-w-4xl">
-      <h1 class="text-4xl font-bold mb-8">Sobre Mim</h1>
+      <h1 class="text-4xl font-bold mb-8 dark:text-white">Sobre Mim</h1>
       
       <div class="grid md:grid-cols-3 gap-8 mb-12">
         <div class="md:col-span-1">
-          <div class="w-64 h-64 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto shadow-xl flex items-center justify-center text-white text-6xl font-bold">
+          <div class="w-64 h-64 bg-gradient-to-br from-primary to-secondary dark:from-red-600 dark:to-red-900 rounded-full mx-auto shadow-xl flex items-center justify-center text-white text-6xl font-bold">
             MC
           </div>
         </div>
         
         <div class="md:col-span-2">
-          <h2 class="text-2xl font-semibold mb-4">Olá! 👋</h2>
-          <div class="prose prose-lg">
-            <p class="mb-4 text-gray-700">
+          <h2 class="text-2xl font-semibold mb-4 dark:text-white">Olá! 👋</h2>
+          <div class="prose prose-lg dark:prose-invert">
+            <p class="mb-4 text-gray-700 dark:text-gray-300">
               Sou especialista em <strong>Ciência da Computação e Cibersegurança</strong> 
               com 17 anos de experiência, unindo maturidade e paixão pela tecnologia.
             </p>
-            <p class="mb-4 text-gray-700">
+            <p class="mb-4 text-gray-700 dark:text-gray-300">
               Este site serve como ponto central de contato e exposição de projetos, 
               além de base para meu laboratório de estudos (<strong>labforense</strong>).
             </p>
-            <p class="text-gray-700">
+            <p class="text-gray-700 dark:text-gray-300">
               Trabalho com demonstração de projetos em Python (como o <strong>Marius AI</strong>), 
               documentação de ferramentas de segurança (Nmap, Metasploit, Kali Linux), 
               e publico artigos sobre ética hacker e defesa cibernética.
@@ -35,11 +35,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </div>
 
       <div class="mb-12">
-        <h2 class="text-3xl font-bold mb-6">Áreas de Atuação</h2>
+        <h2 class="text-3xl font-bold mb-6 dark:text-white">Áreas de Atuação</h2>
         <div class="grid md:grid-cols-2 gap-6">
           <div class="card">
-            <h3 class="text-xl font-semibold mb-3 text-primary">🛡️ Cibersegurança</h3>
-            <ul class="list-disc list-inside text-gray-700 space-y-2">
+            <h3 class="text-xl font-semibold mb-3 text-primary dark:text-red-400">🛡️ Cibersegurança</h3>
+            <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
               <li>Análise forense digital</li>
               <li>Testes de invasão (Pentesting)</li>
               <li>Documentação de ferramentas (Nmap, Metasploit)</li>
@@ -48,8 +48,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
           
           <div class="card">
-            <h3 class="text-xl font-semibold mb-3 text-primary">💻 Desenvolvimento</h3>
-            <ul class="list-disc list-inside text-gray-700 space-y-2">
+            <h3 class="text-xl font-semibold mb-3 text-primary dark:text-red-400">💻 Desenvolvimento</h3>
+            <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
               <li>Python (projetos como Marius AI)</li>
               <li>Automação e scripts de segurança</li>
               <li>Desenvolvimento web (HTML, CSS, JavaScript)</li>
@@ -60,11 +60,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </div>
 
       <div>
-        <h2 class="text-3xl font-bold mb-6">Tecnologias</h2>
+        <h2 class="text-3xl font-bold mb-6 dark:text-white">Tecnologias</h2>
         <div class="flex flex-wrap gap-3">
           {['Python', 'Kali Linux', 'Nmap', 'Metasploit', 'Git/GitHub', 
             'HTML/CSS', 'JavaScript', 'Netlify', 'Ética Hacker', 'Linux'].map((skill) => (
-            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full font-medium border border-primary/20">
+            <span class="bg-primary/10 dark:bg-red-900/30 text-primary dark:text-red-400 px-4 py-2 rounded-full font-medium border border-primary/20 dark:border-red-800">
               {skill}
             </span>
           ))}
