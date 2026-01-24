@@ -1,0 +1,28 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// Busca todos os posts da coleção 'regional'
+const posts = await getCollection('regional');
+
+// Ordena pelos mais recentes
+const sortedPosts = posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+
+<BaseLayout title="Viagens e Região">
+  <section class="py-16 container mx-auto px-4">
+    <h1 class="text-4xl font-bold mb-8">Explorações de Marius Caff</h1>
+    <p class="mb-12 text-gray-600">Relatos de viagens, trilhas e o melhor da Região dos Lagos.</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      {sortedPosts.map(post => (
+        <article class="border rounded-xl p-6 hover:shadow-lg transition">
+          <span class="text-xs font-bold uppercase text-primary">{post.data.category}</span>
+          <h2 class="text-2xl font-bold my-2">{post.data.title}</h2>
+          <p class="text-gray-600 mb-4">{post.data.description}</p>
+          <a href={`/regional/${post.slug}`} class="text-blue-600 font-medium">Ler mais →</a>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
