@@ -4,8 +4,8 @@ export const SITE = {
   author: "labforense",
   email: "contato@mariuscaff.codes",
   github: "https://github.com/labforense",
-  linkedin: "https://linkedin.com/in/mariuscaff",
-  dio: "https://www.dio.me/users/mariuscaff",
+  linkedin: "https://linkedin.com/in/thiagopereira-marius",
+  dio: "https://www.dio.me/users/https://web.dio.me/users/thiagowine?tab=achievements",
 };
 
 export const NAVIGATION = [
