@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const projetos = [
+  {
+    title: "Marius AI",
+    description: "Projeto de inteligência artificial desenvolvido em Python com foco em processamento de linguagem natural",
+    tech: ["Python", "AI/ML", "NLP"],
+    github: "https://github.com/labforense/marius-ai",
+    image: "/images/marius-ai.svg",
+  },
+  {
+    title: "Laboratório Forense",
+    description: "Documentação e demonstrações de ferramentas de segurança, análise forense e pentesting",
+    tech: ["Kali Linux", "Nmap", "Metasploit", "Documentação"],
+    github: "https://github.com/labforense",
+    image: "/images/lab-forense.svg",
+  },
+  {
+    title: "Ferramentas de Segurança",
+    description: "Coleção de scripts e ferramentas para análise de segurança e testes de invasão",
+    tech: ["Python", "Bash", "Security Tools"],
+    github: "https://github.com/labforense",
+    image: "/images/security-tools.svg",
+  },
+];
+---
+
+<BaseLayout title="Projetos">
+  <section class="py-16">
+    <div class="container mx-auto px-4">
+      <h1 class="text-4xl font-bold mb-4 text-center">Meus Projetos</h1>
+      <p class="text-xl text-gray-600 dark:text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+        Projetos focados em cibersegurança, análise forense e desenvolvimento de ferramentas
+      </p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        {projetos.map((projeto) => (
+          <div class="card group hover:scale-105 transition-transform">
+            <div class="w-full h-48 rounded-lg mb-4 overflow-hidden">
+              <img 
+                src={projeto.image} 
+                alt={projeto.title}
+                class="w-full h-full object-cover"
+              />
+            </div>
+            
+            <h3 class="text-xl font-semibold mb-2 dark:text-white">{projeto.title}</h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">{projeto.description}</p>
+            
+            <div class="flex flex-wrap gap-2 mb-4">
+              {projeto.tech.map((tech) => (
+                <span class="bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-3 py-1 rounded-full text-sm">
+                  {tech}
+                </span>
+              ))}
+            </div>
+            
+            {projeto.github && (
+              <a href={projeto.github} target="_blank" rel="noopener noreferrer"
+                 class="btn-primary w-full text-center block">
+                Ver no GitHub
+              </a>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
