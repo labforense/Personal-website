@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config';
+---
+
+<BaseLayout>
+  <section class="bg-gradient-to-br from-primary to-secondary text-white py-20 md:py-32">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6 text-white">
+        Olá, sou Marius Caff 👋
+      </h1>
+      <p class="text-xl md:text-2xl mb-8 text-white/90 max-w-2xl mx-auto">
+        Especialista em Ciência da Computação e Cibersegurança com 17 anos de experiência
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/projetos" class="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all">
+          Ver Projetos
+        </a>
+        <a href="/contato" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-primary transition-all">
+          Entre em Contato
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Áreas de Expertise</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+        {['Python', 'Kali Linux', 'Análise Forense', 'Pentesting', 'Nmap', 'Metasploit', 'Ética Hacker', 'Cibersegurança'].map((skill) => (
+          <div class="card text-center">
+            <p class="font-semibold text-gray-800">{skill}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">Vamos trabalhar juntos?</h2>
+      <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+        Disponível para projetos em cibersegurança, desenvolvimento e consultoria técnica
+      </p>
+      <a href="/contato" class="btn-primary">
+        Entre em Contato
+      </a>
+    </div>
+  </section>
+</BaseLayout>

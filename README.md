@@ -1,33 +1,122 @@
 # 🌐 Personal Website - Marius Caff
 
-Este é o repositório do meu site pessoal e portfólio profissional. O projeto reflete a minha jornada de transição de carreira e o meu foco atual em **Ciência da Computação** e **Cibersegurança**.
+Site pessoal e portfólio profissional de **Marius Caff**, especialista em Ciência da Computação e Cibersegurança.
 
-## 🚀 Sobre o Projeto
+🌍 **URL:** [mariuscaff.codes](https://mariuscaff.codes)
 
-O site foi desenvolvido para ser um ponto central de contato e exposição de projetos, unindo a maturidade de 17 anos de experiência no varejo com a paixão pela tecnologia.
+## 🚀 Tecnologias
 
-- **URL:** [mariuscaff.codes](https://mariuscaff.codes/)
-- **Hospedagem:** Netlify
-- **Domínio:** Name.com
+- **Astro** - Framework web moderno
+- **TailwindCSS** - Estilização utility-first
+- **TypeScript** - Type safety
+- **Netlify** - Hosting e CI/CD
+- **Name.com** - Domínio
 
-## 🛠️ Tecnologias Utilizadas
+## ✨ Features
 
-- **HTML5** e **CSS3** (Design focado em performance e acessibilidade).
-- **GitHub** para controle de versão.
-- **Netlify** para CI/CD (Continuous Integration/Continuous Deployment).
+- ⚡ Performance otimizada (static-first)
+- 📱 Design responsivo
+- 🎨 Identidade visual personalizada (vermelho)
+- 🔍 SEO e acessibilidade
+- 📝 Blog com Markdown
+- 💼 Portfólio de projetos
+- 📧 Formulário de contato
 
-## 🛡️ Foco em Cibersegurança
+## 🛠️ Desenvolvimento Local
 
-Como parte do meu laboratório de estudos (**labforense**), este site serve como base para:
-- Demonstração de projetos em Python (como o Marius AI).
-- Documentação de ferramentas de segurança (Nmap, Metasploit, Kali Linux).
-- Publicação de artigos sobre ética hacker e defesa cibernética.
+### Pré-requisitos
+- Node.js 18+
+- npm ou yarn
+
+### Instalação
+
+```bash
+# Clone o repositório
+git clone https://github.com/labforense/Personal-website.git
+cd Personal-website
+
+# Instale dependências
+npm install
+
+# Inicie servidor de desenvolvimento
+npm run dev
+
+# Acesse http://localhost:4321
+```
+
+### Comandos
+
+```bash
+npm run dev       # Servidor de desenvolvimento
+npm run build     # Build de produção
+npm run preview   # Preview do build local
+```
+
+## 📝 Personalização
+
+### Informações pessoais
+Edite `src/config.ts` com seus dados pessoais, links e informações de contato.
+
+### Cores
+Personalize em `tailwind.config.cjs` - cores primárias são vermelho (#dc2626).
+
+### Projetos
+Adicione seus projetos em `src/pages/projetos.astro`.
+
+### Blog
+Crie posts em formato Markdown (estrutura pode ser expandida com Content Collections).
+
+## 🚀 Deploy
+
+### Netlify (Configurado)
+
+O site já está configurado para deploy automático no Netlify:
+
+1. Push para `main` dispara build automático
+2. Build command: `npm run build`
+3. Publish directory: `dist`
+4. Domínio: mariuscaff.codes
+
+### Configuração Manual
+
+Se precisar reconfigurar:
+
+1. Conecte repositório no Netlify
+2. Configure build settings conforme `netlify.toml`
+3. Adicione domínio personalizado nas configurações
+
+## 📂 Estrutura
+
+```
+/
+├── public/              # Assets estáticos
+├── src/
+│   ├── components/      # Componentes reutilizáveis
+│   ├── layouts/         # Layouts base
+│   ├── pages/           # Páginas do site
+│   ├── styles/          # Estilos globais
+│   └── config.ts        # Configurações
+├── astro.config.mjs     # Config Astro
+├── tailwind.config.cjs  # Config Tailwind
+└── netlify.toml         # Config Netlify
+```
+
+## 👤 Sobre o Autor
+
+**Marius Caff** (@labforense)
+- 🛡️ Especialista em Cibersegurança
+- 💻 17 anos de experiência
+- 🐍 Desenvolvedor Python
+- 🔍 Análise Forense Digital
+- 📚 Educador em Ética Hacker
+
+## 📄 Licença
+
+MIT - Uso livre
 
 ## 🤝 Contato
 
-- **LinkedIn:** [Link para seu LinkedIn](https://www.linkedin.com/in/thiagopereira-marius)
-- **DIO:** [Link para seu perfil na DIO](https://web.dio.me/users/thiagowine?tab=achievements)
+- **Email:** contato@mariuscaff.codes
 - **GitHub:** [@labforense](https://github.com/labforense)
-
----
-*"A tecnologia não se importa de onde você veio, mas sim com a sua capacidade de aprender e resolver problemas hoje."*
+- **LinkedIn:** [Marius Caff](https://linkedin.com/in/mariuscaff)
+- **DIO:** [Perfil DIO](https://www.dio.me/users/mariuscaff)

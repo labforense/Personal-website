@@ -1,0 +1,115 @@
+---
+import { SITE, NAVIGATION } from '../config';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { 
+  title = SITE.title, 
+  description = SITE.description 
+} = Astro.props;
+
+const fullTitle = title === SITE.title ? title : `${title} | ${SITE.title}`;
+---
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{fullTitle}</title>
+  <meta name="description" content={description}>
+  <meta name="author" content={SITE.author}>
+  
+  <meta property="og:title" content={fullTitle}>
+  <meta property="og:description" content={description}>
+  <meta property="og:type" content="website">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <nav class="container mx-auto px-4 py-4">
+      <div class="flex items-center justify-between">
+        <a href="/" class="text-2xl font-bold text-primary">
+          {SITE.title}
+        </a>
+        
+        <ul class="hidden md:flex space-x-8">
+          {NAVIGATION.map((item) => (
+            <li>
+              <a href={item.href} class="text-gray-700 hover:text-primary transition-colors font-medium">
+                {item.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+        
+        <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+      
+      <ul id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+        {NAVIGATION.map((item) => (
+          <li>
+            <a href={item.href} class="block py-2 text-gray-700 hover:text-primary transition-colors">
+              {item.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </header>
+
+  <main class="min-h-screen">
+    <slot />
+  </main>
+
+  <footer class="bg-gray-900 text-gray-300 py-12 mt-20">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <p class="mb-4 md:mb-0">
+          © {new Date().getFullYear()} {SITE.title}. Todos os direitos reservados.
+        </p>
+        
+        <div class="flex space-x-6">
+          <a href={SITE.github} target="_blank" rel="noopener noreferrer" 
+             class="hover:text-white transition-colors">
+            GitHub
+          </a>
+          <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer"
+             class="hover:text-white transition-colors">
+            LinkedIn
+          </a>
+          <a href={SITE.dio} target="_blank" rel="noopener noreferrer"
+             class="hover:text-white transition-colors">
+            DIO
+          </a>
+          <a href={`mailto:${SITE.email}`} class="hover:text-white transition-colors">
+            Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    
+    btn?.addEventListener('click', () => {
+      menu?.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
