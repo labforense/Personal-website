@@ -5,27 +5,26 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout title="Sobre">
   <section class="py-16">
     <div class="container mx-auto px-4 max-w-4xl">
-<div class="md:col-span-1">
-  <img 
-    src="/images/image-perfil.png.png" 
-    alt="Foto de Marius Caff" 
-    class="w-64 h-64 rounded-full mx-auto shadow-xl object-cover border-4 border-primary dark:border-black-600"
-  />
-</div>
-          
-          </div>
+      
+      <div class="flex flex-col items-center text-center mb-16">
+        <div class="mb-8">
+          <img 
+            src="/images/image-perfil.png.png" 
+            alt="Foto de Marius Caff" 
+            class="w-64 h-64 rounded-full shadow-xl object-cover border-4 border-primary dark:border-red-600"
+          />
         </div>
-        
-        <div class="md:col-span-2">
-          <h2 class="text-2xl font-semibold mb-4 dark:text-white">Olá! 👋</h2>
-          <div class="prose prose-lg dark:prose-invert">
+
+        <div class="max-w-2xl">
+          <h2 class="text-3xl font-bold mb-6 dark:text-white">Olá! 👋</h2>
+          <div class="prose prose-lg dark:prose-invert mx-auto">
             <p class="mb-4 text-gray-700 dark:text-gray-300">
               Sou estudante em <strong>Ciência da Computação e Cibersegurança</strong> 
               com 17 anos de experiência no mercado varejista, unindo maturidade e paixão pela tecnologia, vinho e café.
             </p>
             <p class="mb-4 text-gray-700 dark:text-gray-300">
               Este site serve como ponto central de contato e exposição de projetos, dicas e orientações de estudo, 
-              além de base para meu laboratório de estudos. Além disso dedico uma seção exclusiva de dicas da região onde moro(Cabo Frio). (<strong>labforense</strong>).
+              além de base para meu laboratório de estudos (<strong>labforense</strong>). Além disso, dedico uma seção exclusiva de dicas da região onde moro (Cabo Frio).
             </p>
             <p class="text-gray-700 dark:text-gray-300">
               Trabalho com demonstração de projetos em Python (como o <strong>Marius AI</strong>), 
@@ -37,11 +36,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </div>
 
       <div class="mb-12">
-        <h2 class="text-3xl font-bold mb-6 dark:text-white">Áreas de Atuação</h2>
+        <h2 class="text-3xl font-bold mb-6 text-center dark:text-white">Áreas de Atuação</h2>
         <div class="grid md:grid-cols-2 gap-6">
-          <div class="card">
+          <div class="border border-gray-200 dark:border-gray-800 rounded-xl p-6 bg-white dark:bg-slate-900 shadow-sm">
             <h3 class="text-xl font-semibold mb-3 text-primary dark:text-red-400">🛡️ Cibersegurança</h3>
-            <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
+            <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 text-left">
               <li>Análise forense digital</li>
               <li>Testes de invasão (Pentesting)</li>
               <li>Documentação de ferramentas (Nmap, Metasploit)</li>
@@ -49,9 +48,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             </ul>
           </div>
           
-          <div class="card">
+          <div class="border border-gray-200 dark:border-gray-800 rounded-xl p-6 bg-white dark:bg-slate-900 shadow-sm">
             <h3 class="text-xl font-semibold mb-3 text-primary dark:text-red-400">💻 Desenvolvimento</h3>
-            <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
+            <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 text-left">
               <li>Python (projetos como Marius AI)</li>
               <li>Automação e scripts de segurança</li>
               <li>Desenvolvimento web (HTML, CSS, JavaScript)</li>
@@ -61,9 +60,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </div>
       </div>
 
-      <div>
+      <div class="text-center">
         <h2 class="text-3xl font-bold mb-6 dark:text-white">Tecnologias</h2>
-        <div class="flex flex-wrap gap-3">
+        <div class="flex flex-wrap justify-center gap-3">
           {['Python', 'Kali Linux', 'Nmap', 'Metasploit', 'Git/GitHub', 
             'HTML/CSS', 'JavaScript', 'Netlify', 'Ética Hacker', 'Linux'].map((skill) => (
             <span class="bg-primary/10 dark:bg-red-900/30 text-primary dark:text-red-400 px-4 py-2 rounded-full font-medium border border-primary/20 dark:border-red-800">
