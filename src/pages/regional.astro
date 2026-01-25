@@ -1,31 +1,26 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Clima from '../components/Clima.astro'; // Importando o novo componente
+import Clima from '../components/Clima.astro';
 
-// Busca todos os posts da coleção 'regional'
 const posts = await getCollection('regional');
-
-// Ordena pelos mais recentes
 const sortedPosts = posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 
 <BaseLayout title="Viagens e Região">
   <section class="py-16 container mx-auto px-4">
-    <h1 class="text-4xl font-bold mb-8">Explorações de Marius Caff</h1>
-    <p class="mb-12 text-gray-600">Relatos de viagens, trilhas e o melhor da Região dos Lagos.</p>
+    <h1 class="text-4xl font-bold mb-8 text-slate-900 dark:text-white">Explorações de Marius Caff</h1>
+    <p class="mb-8 text-gray-600 dark:text-gray-400">Relatos de viagens, trilhas e o melhor da Região dos Lagos.</p>
 
-    <div class="mb-12">
-      <Clima />
-    </div>
+    <Clima />
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
       {sortedPosts.map(post => (
-        <article class="border rounded-xl p-6 hover:shadow-lg transition">
-          <span class="text-xs font-bold uppercase text-primary">{post.data.category}</span>
-          <h2 class="text-2xl font-bold my-2">{post.data.title}</h2>
-          <p class="text-gray-600 mb-4">{post.data.description}</p>
-          <a href={`/regional/${post.slug}`} class="text-blue-600 font-medium">Ler mais →</a>
+        <article class="border border-slate-200 dark:border-slate-800 rounded-xl p-6 hover:shadow-lg transition bg-white dark:bg-slate-900">
+          <span class="text-xs font-bold uppercase text-blue-600">{post.data.category}</span>
+          <h2 class="text-2xl font-bold my-2 text-slate-900 dark:text-white">{post.data.title}</h2>
+          <p class="text-gray-600 dark:text-gray-400 mb-4">{post.data.description}</p>
+          <a href={`/regional/${post.slug}`} class="text-blue-500 font-medium hover:underline">Ler mais →</a>
         </article>
       ))}
     </div>
