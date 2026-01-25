@@ -7,22 +7,58 @@ const posts = await getCollection('regional');
 const sortedPosts = posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 
-<BaseLayout title="Viagens e Região">
-  <section class="py-16 container mx-auto px-4">
-    <h1 class="text-4xl font-bold mb-8 text-slate-900 dark:text-white">Explorações de Marius Caff</h1>
-    <p class="mb-8 text-gray-600 dark:text-gray-400">Relatos de viagens, trilhas e o melhor da Região dos Lagos.</p>
+<BaseLayout title="Geo_Intel">
+  <section class="py-16 md:py-24 bg-black relative">
+    <div class="container mx-auto px-4 max-w-6xl">
+      
+      <div class="mb-16 border-l-4 border-emerald-500 pl-6">
+        <h1 class="text-5xl md:text-7xl font-black mb-4 text-white uppercase italic tracking-tighter">
+          EXPLORAÇÕES <span class="text-emerald-500">REGIONAIS</span>
+        </h1>
+        <p class="font-mono text-emerald-400/60 uppercase tracking-widest text-sm">
+          &gt; Monitoramento geográfico: Região dos Lagos & Expedições Externas // Ativo
+        </p>
+      </div>
 
-    <Clima />
+      <div class="mb-16 group relative border border-emerald-500/20 bg-[#050505] p-1">
+        <div class="bg-emerald-500/10 px-4 py-1 border-b border-emerald-500/20 mb-1 flex justify-between items-center">
+          <span class="font-mono text-[10px] text-emerald-500 uppercase tracking-widest">weather_satellite_feed.v1</span>
+          <div class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_8px_#10b981]"></div>
+        </div>
+        <div class="p-4 md:p-8">
+          <Clima />
+        </div>
+      </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
-      {sortedPosts.map(post => (
-        <article class="border border-slate-200 dark:border-slate-800 rounded-xl p-6 hover:shadow-lg transition bg-white dark:bg-slate-900">
-          <span class="text-xs font-bold uppercase text-blue-600">{post.data.category}</span>
-          <h2 class="text-2xl font-bold my-2 text-slate-900 dark:text-white">{post.data.title}</h2>
-          <p class="text-gray-600 dark:text-gray-400 mb-4">{post.data.description}</p>
-          <a href={`/regional/${post.slug}`} class="text-blue-500 font-medium hover:underline">Ler mais →</a>
-        </article>
-      ))}
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {sortedPosts.map(post => (
+          <article class="group relative border border-emerald-500/10 bg-black p-8 hover:border-cyan-400/50 transition-all duration-500">
+            <div class="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-emerald-500/20 group-hover:border-cyan-500/50 transition-colors"></div>
+            
+            <div class="flex items-center gap-3 mb-6">
+              <span class="bg-emerald-500/10 text-emerald-500 text-[10px] px-3 py-1 font-mono uppercase tracking-tighter border border-emerald-500/20">
+                {post.data.category}
+              </span>
+              <span class="font-mono text-[10px] text-emerald-500/40">
+                DATE: {post.data.date.toLocaleDateString('pt-BR')}
+              </span>
+            </div>
+
+            <h2 class="text-3xl font-black mb-4 text-white uppercase tracking-tight group-hover:text-cyan-400 transition-colors">
+              {post.data.title}
+            </h2>
+            
+            <p class="font-mono text-sm text-emerald-400/70 mb-8 leading-relaxed">
+              {post.data.description}
+            </p>
+
+            <a href={`/regional/${post.slug}`} class="inline-flex items-center gap-2 text-emerald-500 font-mono font-bold text-xs uppercase tracking-widest hover:text-cyan-400 transition-colors group/link">
+              [ Acessar_Arquivo ]
+              <span class="group-hover/link:translate-x-2 transition-transform">→</span>
+            </a>
+          </article>
+        ))}
+      </div>
     </div>
   </section>
 </BaseLayout>
