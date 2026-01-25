@@ -2,70 +2,81 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="Sobre">
-  <section class="py-16">
+<BaseLayout title="Sobre_Marius">
+  <section class="py-16 md:py-24 bg-black relative">
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent"></div>
+    
     <div class="container mx-auto px-4 max-w-4xl">
       
-      <div class="flex flex-col items-center text-center mb-16">
-        <div class="mb-8">
+      <div class="flex flex-col items-center text-center mb-20">
+        <div class="relative group mb-10">
+          <div class="absolute -inset-1 bg-emerald-500 rounded-full opacity-20 group-hover:opacity-40 blur transition duration-500"></div>
           <img 
             src="/images/image-perfil.png.png" 
             alt="Foto de Marius Caff" 
-            class="w-64 h-64 rounded-full shadow-xl object-cover border-4 border-primary dark:border-red-600"
+            class="relative w-64 h-64 rounded-full shadow-2xl object-cover border-2 border-emerald-500/50 p-1 bg-black"
           />
         </div>
 
-        <div class="max-w-2xl">
-          <h2 class="text-3xl font-bold mb-6 dark:text-white">Olá! 👋</h2>
-          <div class="prose prose-lg dark:prose-invert mx-auto">
-            <p class="mb-4 text-gray-700 dark:text-gray-300">
-              Sou estudante em <strong>Ciência da Computação e Cibersegurança</strong> 
-              com 17 anos de experiência no mercado varejista, unindo maturidade e paixão pela tecnologia, vinho e café.
+        <div class="max-w-3xl">
+          <h1 class="text-4xl font-black mb-8 text-white uppercase tracking-tighter italic">
+            &lt; perfil_identidade /&gt;
+          </h1>
+          
+          <div class="font-mono space-y-6 text-emerald-400/90 leading-relaxed">
+            <p class="text-lg">
+              <span class="text-cyan-400 font-bold">root@mariuscaff:~$</span> Sou estudante de <strong>Ciência da Computação e Cibersegurança</strong>. Com uma trajetória de 17 anos no varejo, trago maturidade analítica para o campo da defesa digital e infraestrutura.
             </p>
-            <p class="mb-4 text-gray-700 dark:text-gray-300">
-              Este site serve como ponto central de contato e exposição de projetos, dicas e orientações de estudo, 
-              além de base para meu laboratório de estudos (<strong>labforense</strong>). Além disso, dedico uma seção exclusiva de dicas da região onde moro (Cabo Frio).
+            <p>
+              Este espaço é o meu <span class="text-white border-b border-emerald-500">labforense</span>: um centro de documentação para projetos em Python, ferramentas de segurança e artigos sobre ética hacker.
             </p>
-            <p class="text-gray-700 dark:text-gray-300">
-              Trabalho com demonstração de projetos em Python (como o <strong>Marius AI</strong>), 
-              documentação de ferramentas de segurança (Nmap, Metasploit, Kali Linux), 
-              e publico artigos sobre ética hacker e defesa cibernética.
+            <p class="text-sm opacity-75">
+              // Localização: Cabo Frio, RJ <br/>
+              // Foco: Defesa Cibernética & Desenvolvimento Ofensivo
             </p>
           </div>
         </div>
       </div>
 
-      <div class="mb-12">
-        <h2 class="text-3xl font-bold mb-6 text-center dark:text-white">Áreas de Atuação</h2>
-        <div class="grid md:grid-cols-2 gap-6">
-          <div class="border border-gray-200 dark:border-gray-800 rounded-xl p-6 bg-white dark:bg-slate-900 shadow-sm">
-            <h3 class="text-xl font-semibold mb-3 text-primary dark:text-red-400">🛡️ Cibersegurança</h3>
-            <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 text-left">
-              <li>Análise forense digital</li>
-              <li>Testes de invasão (Pentesting)</li>
-              <li>Documentação de ferramentas (Nmap, Metasploit)</li>
-              <li>Ética hacker e defesa cibernética</li>
+      <div class="mb-20">
+        <h2 class="text-2xl font-mono font-bold mb-10 text-center text-emerald-500 uppercase tracking-widest">
+          [ areas_de_operacao ]
+        </h2>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="group border border-emerald-500/20 bg-[#050505] p-8 hover:border-cyan-400/50 transition-all relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1 h-full bg-emerald-500 group-hover:bg-cyan-400 transition-colors"></div>
+            <h3 class="text-xl font-black mb-6 text-white uppercase tracking-tight flex items-center gap-3">
+              <span class="text-emerald-500">🛡️</span> Cibersegurança
+            </h3>
+            <ul class="font-mono text-sm text-emerald-400/70 space-y-3">
+              <li>&gt; Análise forense digital</li>
+              <li>&gt; Pentesting exploratório</li>
+              <li>&gt; Documentação (Nmap, Metasploit)</li>
+              <li>&gt; Segurança Ofensiva & Ética</li>
             </ul>
           </div>
           
-          <div class="border border-gray-200 dark:border-gray-800 rounded-xl p-6 bg-white dark:bg-slate-900 shadow-sm">
-            <h3 class="text-xl font-semibold mb-3 text-primary dark:text-red-400">💻 Desenvolvimento</h3>
-            <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 text-left">
-              <li>Python (projetos como Marius AI)</li>
-              <li>Automação e scripts de segurança</li>
-              <li>Desenvolvimento web (HTML, CSS, JavaScript)</li>
-              <li>CI/CD (GitHub, Netlify)</li>
+          <div class="group border border-emerald-500/20 bg-[#050505] p-8 hover:border-cyan-400/50 transition-all relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1 h-full bg-emerald-500 group-hover:bg-cyan-400 transition-colors"></div>
+            <h3 class="text-xl font-black mb-6 text-white uppercase tracking-tight flex items-center gap-3">
+              <span class="text-emerald-500">💻</span> Desenvolvimento
+            </h3>
+            <ul class="font-mono text-sm text-emerald-400/70 space-y-3">
+              <li>&gt; Python (Marius AI)</li>
+              <li>&gt; Automação de segurança</li>
+              <li>&gt; Web Dev (Astro, Tailwind)</li>
+              <li>&gt; Pipeline CI/CD</li>
             </ul>
           </div>
         </div>
       </div>
 
       <div class="text-center">
-        <h2 class="text-3xl font-bold mb-6 dark:text-white">Tecnologias</h2>
+        <h2 class="text-2xl font-mono font-bold mb-8 text-white uppercase tracking-widest">Stack_Tecnica.log</h2>
         <div class="flex flex-wrap justify-center gap-3">
-          {['Python', 'Kali Linux', 'Nmap', 'Metasploit', 'Git/GitHub', 
-            'HTML/CSS', 'JavaScript', 'Netlify', 'Ética Hacker', 'Linux'].map((skill) => (
-            <span class="bg-primary/10 dark:bg-red-900/30 text-primary dark:text-red-400 px-4 py-2 rounded-full font-medium border border-primary/20 dark:border-red-800">
+          {['Python', 'Kali Linux', 'Nmap', 'Metasploit', 'Git', 'HTML/CSS', 'JS', 'Netlify', 'Linux'].map((skill) => (
+            <span class="bg-emerald-500/5 border border-emerald-500/30 text-emerald-400 px-5 py-1 text-xs font-mono font-bold hover:bg-emerald-500 hover:text-black transition-all cursor-default">
               {skill}
             </span>
           ))}
