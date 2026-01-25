@@ -4,46 +4,46 @@ import { SITE } from '../config';
 ---
 
 <BaseLayout>
-  <section class="relative bg-black py-24 md:py-40 overflow-hidden border-b border-emerald-500/30">
-    <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#10b981 0.5px, transparent 0.5px); background-size: 24px 24px;"></div>
+  <section class="relative bg-black py-24 md:py-48 overflow-hidden border-b border-emerald-500/30">
+    <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#10b981 0.8px, transparent 0.8px); background-size: 32px 32px;"></div>
     
     <div class="container mx-auto px-4 text-center relative z-10">
-      <div class="inline-block border border-emerald-500/50 bg-emerald-500/10 px-4 py-1 rounded-full text-emerald-400 text-sm font-mono mb-6 animate-pulse">
-        system_status: online
+      <div class="inline-block border border-emerald-500/50 bg-emerald-500/10 px-6 py-1 rounded-none text-emerald-400 text-xs font-mono mb-8 animate-pulse tracking-[0.2em]">
+        SYSTEM_STATUS: ENCRYPTED_ONLINE
       </div>
       
-      <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tighter text-white">
-        MARIUS <span class="text-emerald-500">CAFF</span>
+      <h1 class="text-7xl md:text-9xl font-black mb-8 tracking-tighter text-white uppercase italic">
+        MARIUS <span class="text-emerald-500 not-italic">CAFF</span>
       </h1>
       
-      <p class="text-xl md:text-2xl mb-10 font-mono text-emerald-400/80 max-w-3xl mx-auto leading-relaxed">
-        > Especialista em Ciência da Computação & Cibersegurança<br/>
-        <span class="text-cyan-400 text-lg">17 anos de experiência transformados em defesa digital.</span>
+      <p class="text-xl md:text-2xl mb-12 font-mono text-emerald-400/80 max-w-3xl mx-auto leading-relaxed">
+        <span class="text-emerald-500">&gt;</span> Especialista em Ciência da Computação & Cibersegurança<br/>
+        <span class="text-cyan-400 text-lg font-bold tracking-tight">17 anos de expertise em defesa digital e infraestrutura estratégica.</span>
       </p>
 
-      <div class="flex flex-col sm:flex-row gap-6 justify-center">
-        <a href="/projetos" class="bg-emerald-500 text-black px-10 py-4 rounded-none font-bold hover:bg-cyan-400 transition-all transform hover:-translate-y-1 shadow-[0_0_20px_rgba(16,185,129,0.4)]">
-          ACESSAR PROJETOS
+      <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+        <a href="/projetos" class="w-full sm:w-auto bg-emerald-500 text-black px-12 py-5 font-black hover:bg-cyan-400 transition-all transform hover:scale-105 shadow-[0_0_30px_rgba(16,185,129,0.4)] uppercase tracking-widest">
+          // ACESSAR_PROJETOS
         </a>
-        <a href="/contato" class="border-2 border-emerald-500 text-emerald-500 px-10 py-4 rounded-none font-bold hover:bg-emerald-500 hover:text-black transition-all shadow-[0_0_15px_rgba(16,185,129,0.2)]">
-          ESTABELECER CONTATO
+        <a href="/contato" class="w-full sm:w-auto border-2 border-emerald-500 text-emerald-500 px-12 py-5 font-black hover:bg-emerald-500/10 transition-all uppercase tracking-widest">
+          // PROTOCOLO_CONTATO
         </a>
       </div>
     </div>
   </section>
 
-  <section class="py-20 bg-[#0a0a0a]">
-    <div class="container mx-auto px-4">
-      <h2 class="text-3xl font-mono font-bold text-center mb-16 text-emerald-500 uppercase tracking-widest">
-        Core_Habilidades.exe
+  <section class="py-24 bg-[#050505]">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-mono font-bold mb-20 text-emerald-500 uppercase tracking-[0.5em]">
+        &lt; habilidades_core /&gt;
       </h2>
       
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-1 max-w-6xl mx-auto border border-emerald-500/10">
         {['Python', 'Kali Linux', 'Análise Forense', 'Pentesting', 'Nmap', 'Metasploit', 'Ética Hacker', 'Cibersegurança'].map((skill) => (
-          <div class="group border border-emerald-900/50 bg-black p-6 hover:border-cyan-500 transition-all duration-300 relative overflow-hidden">
-            <div class="absolute top-0 right-0 w-2 h-2 bg-emerald-500 opacity-50 group-hover:bg-cyan-400"></div>
+          <div class="group bg-black p-10 hover:bg-emerald-500/5 transition-all duration-500 relative border border-emerald-500/10">
+            <div class="absolute top-0 right-0 w-1 h-1 bg-emerald-500 group-hover:bg-cyan-400 group-hover:w-full transition-all"></div>
             
-            <p class="font-mono font-bold text-emerald-500 group-hover:text-cyan-400 tracking-tight">
+            <p class="font-mono font-bold text-emerald-500/60 group-hover:text-cyan-400 transition-colors uppercase text-sm">
               {skill}
             </p>
           </div>
@@ -52,14 +52,14 @@ import { SITE } from '../config';
     </div>
   </section>
 
-  <section class="py-24 bg-black relative border-t border-emerald-500/20">
+  <section class="py-32 bg-black relative border-t border-emerald-500/20">
     <div class="container mx-auto px-4 text-center">
-      <h2 class="text-4xl font-bold mb-6 text-white tracking-tight">Pronto para fortalecer sua infraestrutura?</h2>
-      <p class="text-xl text-emerald-400/60 font-mono mb-10 max-w-2xl mx-auto">
-        Disponível para consultoria técnica, auditorias de segurança e desenvolvimento de scripts personalizados.
+      <h2 class="text-5xl font-black mb-8 text-white tracking-tighter uppercase">Fortalecer Infraestrutura?</h2>
+      <p class="text-xl text-emerald-400/60 font-mono mb-12 max-w-2xl mx-auto italic">
+        Auditorias de segurança, desenvolvimento de scripts defensivos e consultoria técnica especializada.
       </p>
-      <a href="/contato" class="inline-block bg-white text-black px-12 py-4 font-black hover:bg-emerald-500 transition-colors uppercase">
-        Iniciar Protocolo de Contato
+      <a href="/contato" class="inline-block bg-white text-black px-16 py-5 font-black hover:bg-emerald-500 transition-all uppercase tracking-[0.2em] shadow-2xl">
+        Iniciar Conexão
       </a>
     </div>
   </section>
