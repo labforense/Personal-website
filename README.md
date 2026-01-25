@@ -104,15 +104,12 @@ Se precisar reconfigurar:
 ## 👤 Sobre o Autor
 
 **Marius Caff** (@labforense)
-- 🛡️ Especialista em Cibersegurança
-- 💻 17 anos de experiência
+- 🛡️ Especializando em Cibersegurança
+- 💻 17 anos de experiência no mercado varejista
 - 🐍 Desenvolvedor Python
 - 🔍 Análise Forense Digital
-- 📚 Educador em Ética Hacker
+- 📚 Estudante de Ética Hacker
 
-## 📄 Licença
-
-MIT - Uso livre
 
 ## 🤝 Contato
 
