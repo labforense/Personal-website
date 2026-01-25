@@ -10,7 +10,15 @@ Cabo Frio é muito mais do que apenas um destino de verão. Como morador e empre
 ### Onde ir:
 
 1. **Passagem:** O bairro mais antigo, com arquitetura histórica.
-2. **Praia do Forte:** O cartão postal, ideal para caminhadas matinais. 
+ 
+O Bairro da Passagem é um verdadeiro tesouro histórico em Cabo Frio.
+
+![Casario histórico no Bairro da Passagem](/images/Bairro-da-Passagem.jpg.jfif)
+
+### Por que visitar?
+O bairro é o polo gastronômico de Cabo Frio, unindo história e excelente culinária.
+
+3. **Praia do Forte:** O cartão postal, ideal para caminhadas matinais. 
 
 ![Vista da Praia do Forte em Cabo Frio](/images/praia-do-forte.jpg.jfif)
 
