@@ -13,5 +13,6 @@ export const NAVIGATION = [
   { name: 'Sobre', href: '/sobre' },
   { name: 'Projetos', href: '/projetos' },
   { name: 'Blog', href: '/blog' },
+  { name: 'Regional', href: '/regional' }, // Adicione esta linha
   { name: 'Contato', href: '/contato' },
 ];
