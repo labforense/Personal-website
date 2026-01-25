@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Clima from '../components/Clima.astro'; // Importando o novo componente
 
 // Busca todos os posts da coleção 'regional'
 const posts = await getCollection('regional');
@@ -13,6 +14,10 @@ const sortedPosts = posts.sort((a, b) => b.data.date.valueOf() - a.data.date.val
   <section class="py-16 container mx-auto px-4">
     <h1 class="text-4xl font-bold mb-8">Explorações de Marius Caff</h1>
     <p class="mb-12 text-gray-600">Relatos de viagens, trilhas e o melhor da Região dos Lagos.</p>
+
+    <div class="mb-12">
+      <Clima />
+    </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
       {sortedPosts.map(post => (
