@@ -9,6 +9,9 @@ Cabo Frio é muito mais do que apenas um destino de verão. Como morador e empre
 
 ### Onde ir:
 
-1. **Passagem:** O bairro mais antigo, com arquitetura histórica e ótimos restaurantes.
-2. **Praia do Forte:** O cartão postal, ideal para caminhadas matinais. ![Praia do Forte](/praia-do-forte.jpg)
+1. **Passagem:** O bairro mais antigo, com arquitetura histórica.
+2. **Praia do Forte:** O cartão postal, ideal para caminhadas matinais. 
+
+![Vista da Praia do Forte em Cabo Frio](/images/praia-do-forte.jpg.jfif)
+
 3. **Gastronomia:** A harmonização de vinhos com frutos do mar locais é uma experiência única.
